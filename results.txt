@@ -1,0 +1,17 @@
+House Price Predictor (C++ rewrite of Day 02)
+=============================================
+Total houses: 120
+Train: 96 houses, Test: 24 houses
+
+R^2 score: 0.908
+MAE: Rs. 3.21 lakh  (average error)
+RMSE: Rs. 4.00 lakh
+
+Feature coefficients (Rs. lakh per unit):
+  Area_sqft: 0.011
+  Bedrooms: 5.923
+  Age_years: -0.323
+  Distance_km: -1.329
+Intercept: Rs. 11.24 lakh
+
+Example house (1800 sqft, 3 BHK, 5 yrs old, 4 km): Rs. 42.48 lakh
